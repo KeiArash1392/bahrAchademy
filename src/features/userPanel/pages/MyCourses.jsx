@@ -162,7 +162,7 @@ const MyCourses = () => {
     const response = await axios.patch(
       `${baseUrl}/NewVersion/CoursePayment/StepOneToPay/${reserveId}`,
       {
-        callbackUrl: `${window.location.origin}/paymentVerify?reserveId=${reserveId}`,
+        callbackUrl: `${window.location.origin + "/bahrAchademy"}/paymentVerify?reserveId=${reserveId}`,
       },
       {
         headers: {
