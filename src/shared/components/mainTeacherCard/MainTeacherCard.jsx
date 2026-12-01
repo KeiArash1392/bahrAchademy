@@ -19,18 +19,18 @@ const MainTeacherCard = ({ data, newWidth = false, isLoading }) => {
       tiltMaxAngleY={15}
       perspective={1000}
       transitionSpeed={1500}
-      className={`${newWidth && "w-78.75"}`}
+      className={`${newWidth && "w-78.75"} w-full`}
     >
-      <Link to={`/teachers/${teacherId}`}>
+      <Link to={`/teachers/${teacherId}`} className="w-full">
         <div
-          className={`border bg-surface h-86.5 border-transparent rounded-[20px] relative max-[435px]:w-[calc(100vw-80px)] hover:shadow-[0_2px_5px_0_#00000040] flex flex-col justify-center items-center ${newWidth && "w-78.75"} group`}
+          className={`border bg-surface h-86.5 border-transparent rounded-[20px] relative max-[435px]:w-[calc(100vw-80px)] mx-auto hover:shadow-[0_2px_5px_0_#00000040] flex flex-col justify-center items-center ${newWidth && "w-78.75"} group`}
         >
           <div
-            className={`${newWidth ? "w-70.5" : "w-78.25"} h-45.75 rounded-[20px] overflow-hidden`}
+            className={`${newWidth ? "w-70.5" : "w-78.25"} h-45.75 rounded-[20px] overflow-hidden flex justify-center`}
           >
             <img
               src={pictureAddress || imageInitialValue}
-              className={`${newWidth ? "w-70.5" : "w-78.25"} h-45.75 max-[435px]:w-[calc(100%-40px)] rounded-[20px] group-hover:scale-110`}
+              className={`${newWidth ? "w-70.5" : "w-78.25"} h-45.75 max-[435px]:w-[calc(100%-40px)] max-[386px]:w-[calc(100%-100px)] rounded-[20px] group-hover:scale-110`}
               onError={(e) => {
                 e.target.src = imageInitialValue;
               }}

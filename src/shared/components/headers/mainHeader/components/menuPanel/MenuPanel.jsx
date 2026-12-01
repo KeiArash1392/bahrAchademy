@@ -20,6 +20,7 @@ const MenuPanel = ({ onClose, isOpened }) => {
           <NavigationMenuNavLink tittle={"صفحه اصلی"} link={"/"} />
           <NavigationMenuNavLink tittle={"دوره ها"} link={"/courses"} />
           <NavigationMenuNavLink tittle={"اخبار ها"} link={"/news"} />
+          <NavigationMenuNavLink tittle={"اساتید"} link={"/teachers"} />
           <div className="h-fit max-[416px]:block hidden">
             <NavigationMenuNavLink
               tittle={
