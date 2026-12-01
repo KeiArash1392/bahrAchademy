@@ -94,8 +94,8 @@ const UserMainInformation = () => {
               ]}
             />
             <UserPanelTextBox
-              fieldId={"birthDay"}
-              nameName={"birthDay"}
+              fieldId={"birthDate"}
+              nameName={"birthDate"}
               placeHolder={""}
               lable={"تاریخ تولد"}
               date={true}
