@@ -7,7 +7,7 @@ import defenderIcon from "../../assets/menu/defender/defender.png";
 import selectedDefenderIcon from "../../assets/menu/defender/selectedDefender.png";
 import logOutIcon from "../../assets/menu/logOut/logOut.png";
 
-const UserPanelMenu = () => {
+const UserPanelMenu = ({showMenu, setShowMenu}) => {
   const navigate = useNavigate();
   const menuCardList2 = [
     {
@@ -33,6 +33,7 @@ const UserPanelMenu = () => {
           selectedIcon={item.selectedIcon}
           onClick={() => {
             navigate(item.to);
+            setShowMenu(false)
           }}
           path={item.to}
         />
@@ -47,6 +48,7 @@ const UserPanelMenu = () => {
           selectedIcon={item.selectedIcon}
           onClick={() => {
             navigate(item.to);
+            setShowMenu(false)
           }}
           path={item.to}
         />
@@ -59,6 +61,7 @@ const UserPanelMenu = () => {
           localStorage.removeItem("token");
           navigate("/")
           window.location.reload();
+          setShowMenu(false)
         }}
         path={"#"}
       />

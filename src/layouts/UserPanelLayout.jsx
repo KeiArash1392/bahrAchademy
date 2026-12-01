@@ -25,15 +25,15 @@ const UserPanelLayout = () => {
           ☰
         </button>
         <div className={`w-80.25 h-full rounded-40 bg-background shrink-0 max-[1135px]:hidden`}>
-          <UserPanelMenu />
+          <UserPanelMenu setShowMenu={setShowMenu} showMenu={showMenu} />
         </div>
         <div className={`rounded-40 bg-background absolute left-0 top-0  ${showMenu ? "w-screen z-50 h-screen" : "w-full -z-50 h-0"}`}>
-          <UserPanelMenu />
+          <UserPanelMenu setShowMenu={setShowMenu} showMenu={showMenu} />
         </div>
         <div className="flex-1 h-full flex flex-col gap-8">
           <PanelHeader userInfo={serverResponse} />
           <div className="w-full flex-1 bg-background rounded-32 flex justify-center items-center shrink-0">
-            <div className="w-[calc(100%-50px)] h-[calc(100%-50px)] overflow-y-scroll max-[512px]:w-[calc(100vw-60px)]">
+            <div className="w-[calc(100%-50px)] h-[calc(100%-50px)] overflow-y-auto max-[512px]:w-[calc(100vw-60px)]">
               <Outlet
                 context={{
                   userInfo: serverResponse,

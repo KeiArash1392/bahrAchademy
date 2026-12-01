@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import { createHashRouter } from "react-router";
 import AuthFlow from "../../features/auth/components/authLayout/AuthFlow.jsx";
 import {
   loginPanels,
@@ -36,7 +36,7 @@ import MyCommentsInCourse from "../../features/userPanel/pages/MyCommentsInCours
 import MyCommentsInNews from "../../features/userPanel/pages/MyCommentsInNews.jsx";
 import SecuritySettings from "../../features/userPanel/pages/SecuritySettings.jsx";
 
-const router = createBrowserRouter([
+const router = createHashRouter([
   { path: "/paymentVerify", element: <PaymentVerify /> },
   {
     path: "/login",
