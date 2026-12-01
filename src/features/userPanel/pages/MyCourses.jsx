@@ -175,7 +175,7 @@ const MyCourses = () => {
 
   return (
     <div
-      className={`${myCourses?.length === 0 && "flex justify-center items-center"} min-h-[300px] bg-surface rounded-3xl overflow-hidden max-[512px]:w-[calc(100%-20px)] mx-auto`}
+      className={`${myCourses?.length === 0 && "flex justify-center items-center"} h-full bg-surface rounded-3xl overflow-hidden max-[512px]:w-[calc(100%-20px)] mx-auto`}
     >
       {myCourses?.length === 0 && (
         <span className="font-Estedad-VF font-regular text-[16px] text-text-muted z-50">
