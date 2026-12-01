@@ -195,6 +195,11 @@ const MyCourses = () => {
       </div>
 
       <div className="hidden max-[800px]:flex flex-wrap gap-4 p-4">
+      {myCourses?.length === 0 && (
+        <span className="font-Estedad-VF font-regular text-[16px] text-text-muted">
+          موردی برای نمایش وجود ندارد
+        </span>
+      )}
         {myCourses?.map((course) => (
           <div className="w-full bg-surface border-border border rounded-2xl p-4 flex flex-col gap-3">
             <div className="flex items-center gap-3 w-fit justify-center">
