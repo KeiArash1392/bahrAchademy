@@ -40,7 +40,10 @@ const UserMainInformation = () => {
     formData.append("UserAbout", values.describe);
     formData.append("NationalCode", values.meliCode);
     formData.append("Gender", values.genderMale);
-    formData.append("BirthDay", values.birthDate);
+    formData.append(
+      "BirthDay",
+      values.birthDate ? `${values.birthDate}T00:00:00.000Z` : "",
+    );
     try {
       const response = await putToApiWithToast(
         "https://fe-api.hexorix.net/SharePanel/UpdateProfileInfo",
