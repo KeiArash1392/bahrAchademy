@@ -178,7 +178,7 @@ const MyCourses = () => {
       className={`${myCourses?.length === 0 && "flex justify-center items-center"} h-full bg-surface rounded-3xl overflow-hidden max-[512px]:w-[calc(100%-20px)] mx-auto`}
     >
       {myCourses?.length === 0 && (
-        <span className="font-Estedad-VF font-regular text-[16px] text-text-muted">
+        <span className="font-Estedad-VF font-regular text-[16px] text-text-muted z-50">
           موردی برای نمایش وجود ندارد
         </span>
       )}
@@ -195,11 +195,6 @@ const MyCourses = () => {
       </div>
 
       <div className="hidden max-[800px]:flex flex-wrap gap-4 p-4">
-      {myCourses?.length === 0 && (
-        <span className="font-Estedad-VF font-regular text-[16px] text-text-muted">
-          موردی برای نمایش وجود ندارد
-        </span>
-      )}
         {myCourses?.map((course) => (
           <div className="w-full bg-surface border-border border rounded-2xl p-4 flex flex-col gap-3">
             <div className="flex items-center gap-3 w-fit justify-center">
